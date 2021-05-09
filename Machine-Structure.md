@@ -1,7 +1,6 @@
 Now, you need to make the structure itself that will be  required for the machine to works. This parts is made with datapacks, so make sure you know how to setup datapacks.
 
-First, make a .json file in data/mm/data/recipes/structure.json
-structure.json can be replaced with the name you want.
+First, make a .json file in data/mm/data/recipes/structure.json. The structure.json can be replaced with the name you want.
 
 Now make a first line that will set the type of the json.
 ```json
@@ -20,7 +19,7 @@ After that, you need to setup the controller ID of the machine.
 ```
 In this example, the controller Id is basic but it's not required. You can change it, you just need to make sure it is registered in the config.json of the mod.
 
-Now, set a ID for the structure. It can be whatever you want. 
+Now, set a ID for the structure.
 ```json
 {
     "type": "masterfulmachinery:machine_structure",
