@@ -112,7 +112,7 @@ Now set the type of the material that will be output from the machine. "items" i
 ```
 
 ## 7) Output Content
-Can be the same as Input Content but can't be tag. You need to set a item.
+Can be the same as [Input Content](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-3:-Machine-Recipes#5-input-content) but can't be tag. You need to set a item.
 ```json
 {
     "type": "masterfulmachinery:machine_process",
