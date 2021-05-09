@@ -15,6 +15,34 @@ A script that register a basic controller and a basic item port for output and i
 }
 ```
 
+A script that register a basic controller, a basic item, fluid and energy port for output and input.
+```json
+{
+  "controllerId": "basic",
+  "ports": [
+    {
+      "type": "masterfulmachinery:items",
+      "data": {
+        "rows": 3,
+        "columns": 3
+      }
+    },
+    {
+      "type": "masterfulmachinery:energy",
+      "data": {
+        "capacity": 30000
+      }
+    },
+    {
+      "type": "masterfulmachinery:fluids",
+      "data": {
+        "capacity": 10000
+      }
+    }
+  ]
+}
+```
+
 A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
 ```json
 {
