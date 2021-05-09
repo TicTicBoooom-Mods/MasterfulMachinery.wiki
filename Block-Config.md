@@ -56,3 +56,5 @@ The `data` limits for the item ports are 3 rows and 3 columns for a total of 9 i
 The limits for the energy is 30000 FE capacity for each.
 
 The limits for the fluid ports is 10000 mB so 10 buckets.
+
+Each port type requires an `id` field to identify differences between tiers of the same type.
