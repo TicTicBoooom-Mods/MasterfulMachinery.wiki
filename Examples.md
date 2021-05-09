@@ -11,7 +11,7 @@ A script that register a basic controller and a basic item port for output and i
             "id": "item",
             "data": {
                 "rows": 4,
-                "collumns": 9
+                "columns": 9
             }
 
         }
