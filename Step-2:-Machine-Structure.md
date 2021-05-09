@@ -3,7 +3,7 @@ Now, you need to make the structure itself that will be  required for the machin
 For it to actually works you will need to make a .json file in data/mm/data/recipes/structure.json. "structure" can be replaced with the name you want.
 
 ## 1) Recipe Type
-Make a first line that will set the type of the json.
+Make a first line that will set the type of the recipe.
 ```json
 {
     "type": "masterfulmachinery:machine_structure"
