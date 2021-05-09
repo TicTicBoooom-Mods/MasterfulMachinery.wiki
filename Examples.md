@@ -1,4 +1,6 @@
 # Config
+### These need to be placed on the Masterful Machinery config folder.
+
 A script that register a basic controller and a basic item port for output and input.
 ```json
 {
@@ -45,6 +47,8 @@ A script that register a basic controller, a basic item, fluid and energy port f
 ```
 
 # Datapacks
+### All of these files need to be placed on a custom datapack in a json file placed in "data/mm/data/recipes". If you use KubeJS you can just event.custom these.
+
 A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
 ```json
 {
