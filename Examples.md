@@ -1,3 +1,4 @@
+# Config
 A script that register a basic controller and a basic item port for output and input.
 ```json
 {
@@ -43,6 +44,7 @@ A script that register a basic controller, a basic item, fluid and energy port f
 }
 ```
 
+# Datapacks
 A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
 ```json
 {
