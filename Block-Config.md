@@ -10,3 +10,32 @@ The following file is a basic example of creating a single controller block with
  "ports": []
 }
 ```
+
+to add different tiers of ports you can do the following:
+
+```json
+{
+  "controllerId": "basic",
+  "ports": [
+    {
+      "type": "masterfulmachinery:items",
+      "data": {
+        "rows": 3,
+        "columns": 3
+      }
+    },
+    {
+      "type": "masterfulmachinery:energy",
+      "data": {
+        "capacity": 30000
+      }
+    },
+    {
+      "type": "masterfulmachinery:fluids",
+      "data": {
+        "capacity": 10000
+      }
+    }
+  ]
+}
+```
