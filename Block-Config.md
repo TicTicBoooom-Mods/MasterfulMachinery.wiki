@@ -39,3 +39,12 @@ to add different tiers of ports you can do the following:
   ]
 }
 ```
+The previous snippet will add 6 blocks (input and output for each type).
+you must define each tier of port with a given type and it's required limits.
+
+For example the first port tier is of the `masterfulmachinery:items` type, which will add a block for items input and output.
+
+The second `masterfulmachinery:energy` which adds a Forge Energy input and output.
+
+The third and final `masterfulmachinery:fluids` which adds a fluid input and output.
+
