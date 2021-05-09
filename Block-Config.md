@@ -19,6 +19,7 @@ to add different tiers of ports you can do the following:
   "ports": [
     {
       "type": "masterfulmachinery:items",
+      "id": "basic",
       "data": {
         "rows": 3,
         "columns": 3
@@ -26,12 +27,14 @@ to add different tiers of ports you can do the following:
     },
     {
       "type": "masterfulmachinery:energy",
+      "id": "chungus",
       "data": {
-        "capacity": 30000
+        "capacity": 1000000000
       }
     },
     {
       "type": "masterfulmachinery:fluids",
+      "id": "small",
       "data": {
         "capacity": 10000
       }
