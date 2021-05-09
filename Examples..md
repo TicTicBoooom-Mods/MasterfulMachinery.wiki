@@ -1,0 +1,79 @@
+A script that register a basic controller and a basic item port for output and input.
+```json
+{
+    "controllerId": "basic",
+    "ports": [
+        {
+            "type": "masterfulmachinery:items",
+            "data": {
+                "rows": 4,
+                "collumns": 9
+            }
+
+        }
+    ]
+}
+```
+
+A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
+```json
+{
+    "type": "masterfulmachinery:machine_structure",
+    "controllerId": "basic",
+    "id": "example_structure",
+    "blocks": [
+        {
+            "pos":{
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "block": "masterfulmachinery:basic_port_items_input"
+        },
+        {
+            "pos":{
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "block": "minecraft:cobblestone"
+        },
+        {
+            "pos":{
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "block": "masterfulmachinery:basic_port_items_output"
+        }
+    ]
+}
+```
+
+A recipe that will transform 2 wools into 4 string.
+```json
+{
+    "type": "masterfulmachinery:machine_process",
+    "structureId": "example_structure",
+    "controllerId": "basic",
+    "ticks": 100,
+    "inputs": [
+        {
+            "type": "masterfulmachinery:items",
+            "data":{
+                "tag": "minecraft:wools",
+                "count": 2
+            }
+        }
+    ],
+    "outputs":[
+        {
+            "type": "masterfulmachinery:items",
+            "data":{
+                "item": "minecraft:string",
+                "count": 4
+            }
+        }
+    ]
+}
+```
