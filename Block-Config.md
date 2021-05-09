@@ -48,3 +48,8 @@ The second `masterfulmachinery:energy` which adds a Forge Energy input and outpu
 
 The third and final `masterfulmachinery:fluids` which adds a fluid input and output.
 
+The `data` limits for the item ports are 3 rows and 3 columns for a total of 9 inventory slots.
+
+The limits for the energy is 30000 FE capacity for each.
+
+The limits for the fluid ports 
