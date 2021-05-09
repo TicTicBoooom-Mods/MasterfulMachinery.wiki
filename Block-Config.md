@@ -4,9 +4,9 @@ To create a controller block, you must add a JSON file to the `config/masterful_
 
 The following file is a basic example of creating a single controller block with the id `basic_controller`.
 
-`
+```json
 {
-  "controllerId": "basic",
-  "ports": []
+ "controllerId": "basic",
+ "ports": []
 }
-`
+```
