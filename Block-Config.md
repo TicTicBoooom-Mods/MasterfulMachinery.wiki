@@ -2,7 +2,7 @@ Firstly you need a controller block, This block is used to control what a machin
 
 To create a controller block, you must add a JSON file to the `config/masterful_machinery/controller`
 
-The following file is a basic example of creating a single controller block.
+The following file is a basic example of creating a single controller block with the id `basic_controller`.
 `
 {
   "controllerId": "basic",
