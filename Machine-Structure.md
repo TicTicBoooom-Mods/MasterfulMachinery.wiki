@@ -2,7 +2,7 @@ Now, you need to make the structure itself that will be  required for the machin
 
 First, make a .json file in data/mm/data/recipes/structure.json. "structure" can be replaced with the name you want.
 
-# 1) Recipe Type
+## 1) Recipe Type
 Make a first line that will set the type of the json.
 ```json
 {
@@ -11,7 +11,7 @@ Make a first line that will set the type of the json.
 ```
 It will tell the datapack that the json is for the structure of the machine. You can't change it to something else or it won't works.
 
-# 2) Controller Id
+## 2) Controller Id
 After that, you need to setup the controller ID of the machine.
 ```json
 {
@@ -21,7 +21,7 @@ After that, you need to setup the controller ID of the machine.
 ```
 In this example, the controller Id is basic but it's not required. You can change it, you just need to make sure it is registered in the config.json of the mod.
 
-# 3) Structure Id
+## 3) Structure Id
 Now, set a ID for the structure.
 ```json
 {
@@ -32,7 +32,7 @@ Now, set a ID for the structure.
 ```
 In this example, we named the structure "example_structure" you can set it to whatever you want, just choose a good name that represents the machine.
 
-# 4) Required Blocks
+## 4) Required Blocks
 After setting up the id of the structure, you now need to setup the required block for the structure.
 ```json
 {
