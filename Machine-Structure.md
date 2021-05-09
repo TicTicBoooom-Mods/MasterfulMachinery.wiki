@@ -56,6 +56,7 @@ After setting up the id of the structure, you now need to setup the required blo
 }
 ```
 In this example we setup two relative coordinate for the Output and Input port. Note that the "x", "y" and "z" coordinates are relative to the controller position. 
+
 Here a example.
 ```json
         {
