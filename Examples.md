@@ -10,7 +10,7 @@ A script that register a basic controller and a basic item port for output and i
         {
             "type": "masterfulmachinery:items",
             "id": "item",
-            "name": "Item"
+            "name": "Item",
             "data": {
                 "rows": 4,
                 "columns": 9
