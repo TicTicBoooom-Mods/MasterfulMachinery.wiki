@@ -38,7 +38,7 @@ A script that register a basic controller, a basic item, fluid and energy port f
     },
     {
       "type": "masterfulmachinery:energy",
-      "name": "Basic Item",
+      "name": "Basic Energy",
       "id": "chungus",
       "data": {
         "capacity": 1000000000
@@ -46,7 +46,7 @@ A script that register a basic controller, a basic item, fluid and energy port f
     },
     {
       "type": "masterfulmachinery:fluids",
-      "name": "Small Item",
+      "name": "Small Fluid",
       "id": "small",
       "data": {
         "capacity": 10000
