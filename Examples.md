@@ -9,6 +9,7 @@ A script that register a basic controller and a basic item port for output and i
         {
             "type": "masterfulmachinery:items",
             "id": "item",
+            "name": "Item"
             "data": {
                 "rows": 4,
                 "columns": 9
@@ -23,10 +24,12 @@ A script that register a basic controller, a basic item, fluid and energy port f
 ```json
 {
   "controllerId": "basic",
+  "name": "Basic",
   "ports": [
     {
-      "type": "masterfulmachinery:items",         
-      "id": "item",
+      "type": "masterfulmachinery:items",
+      "name": "Basic Item",
+      "id": "basic",
       "data": {
         "rows": 3,
         "columns": 3
@@ -34,16 +37,26 @@ A script that register a basic controller, a basic item, fluid and energy port f
     },
     {
       "type": "masterfulmachinery:energy",
-      "id": "energy",
+      "name": "Basic Item",
+      "id": "chungus",
       "data": {
-        "capacity": 30000
+        "capacity": 1000000000
       }
     },
     {
       "type": "masterfulmachinery:fluids",
-      "id": "fluid",
+      "name": "Small Item",
+      "id": "small",
       "data": {
         "capacity": 10000
+      }
+    },
+    {
+      "type": "masterfulmachinery:mekanism_gas",
+      "name": "Gassy",
+      "id": "gassy",
+      "data": {
+        "capacity": 100000
       }
     }
   ]
