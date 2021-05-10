@@ -5,6 +5,7 @@ A script that register a basic controller and a basic item port for output and i
 ```json
 {
     "controllerId": "basic",
+    "name": "Basic",
     "ports": [
         {
             "type": "masterfulmachinery:items",
