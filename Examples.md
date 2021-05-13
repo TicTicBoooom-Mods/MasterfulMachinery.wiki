@@ -113,7 +113,7 @@ A recipe that will transform 2 wools into 4 string.
         {
             "type": "masterfulmachinery:items",
             "data":{
-                "tag": "minecraft:wools",
+                "tag": "minecraft:wool",
                 "count": 2
             }
         }
