@@ -9,8 +9,8 @@ A script that register a basic controller and a basic item port for output and i
     "ports": [
         {
             "type": "masterfulmachinery:items",
-            "id": "item",
             "name": "Item",
+            "id": "item",
             "data": {
                 "rows": 4,
                 "columns": 9
@@ -21,7 +21,7 @@ A script that register a basic controller and a basic item port for output and i
 }
 ```
 
-A script that register a basic controller, a basic item, fluid and energy port for output and input.
+A script that register's a basic controller, a item, fluid, energy, gas and slurry port for input and output.
 ```json
 {
   "controllerId": "basic",
@@ -59,13 +59,21 @@ A script that register a basic controller, a basic item, fluid and energy port f
       "data": {
         "capacity": 100000
       }
+    },
+    {
+      "type": "masterfulmachinery:mekanism_slurry",
+      "name": "MekSlurry",
+      "id": "mekslurry",
+      "data": {
+        "capacity": 1000000
+      }
     }
   ]
 }
 ```
 
 # Datapacks
-### All of these files need to be placed on a custom datapack in a json file placed in "data/mm/recipes". If you use KubeJS you can just event.custom these.
+### All of these files need to be placed on a custom datapack in a json file placed in "datapacks/(datapack name)/data/mm/recipes". If you use KubeJS you can just event.custom these.
 
 A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
 ```json
@@ -80,7 +88,7 @@ A simple machine that will require a Item input on the left of the controller, a
                 "y": 0,
                 "z": 0
             },
-            "block": "masterfulmachinery:basic_port_items_input"
+            "block": "masterfulmachinery:basic_basic_port_items_input"
         },
         {
             "pos":{
@@ -96,13 +104,13 @@ A simple machine that will require a Item input on the left of the controller, a
                 "y": 0,
                 "z": 0
             },
-            "block": "masterfulmachinery:basic_port_items_output"
+            "block": "masterfulmachinery:basic_basic_port_items_output"
         }
     ]
 }
 ```
 
-A recipe that will transform 2 wools into 4 string.
+A recipe that will transform 2 "tag" minecraft:wool into 4 string after 5 seconds have passed.
 ```json
 {
     "type": "masterfulmachinery:machine_process",
