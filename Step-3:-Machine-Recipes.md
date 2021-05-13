@@ -10,7 +10,7 @@ Make a first line that will set the type of the recipe.
     "type": "masterfulmachinery:machine_process"
 }
 ```
-It will tell the datapack that the json is for the processing recipes of the machine. You can't change it to something else or it won't works.
+It will tell the datapack that the json is for the processing recipes of the machine. You can't change it to something else or it won't work.
 
 ## 2) Structure Id
 Now set the structure Id of the structure that you want this recipe to be implemented.
@@ -20,7 +20,7 @@ Now set the structure Id of the structure that you want this recipe to be implem
     "structureId": "example_structure"
 }
 ```
-In this example, we named the structure "example_structure". Set the name that you choosed [here](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-2:-Machine-Structure#3-structure-id).
+In this example, we named the structure "example_structure". Set the name that you choose [here](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-2:-Machine-Structure#3-structure-id).
 
 ## 3) Controller Id
 After that, set the controller Id of the structure that you want this recipe to be implemented.
@@ -31,7 +31,7 @@ After that, set the controller Id of the structure that you want this recipe to 
     "controllerId": "basic"
 }
 ```
-In this example, we named the controller "basic". Set the name that you choosed [here](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-2:-Machine-Structure#2-controller-id)
+In this example, we named the controller "basic". Set the name that you choose [here](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-2:-Machine-Structure#2-controller-id)
 
 ## 3) Recipe Time
 Now set the time in ticks that you want this recipe to be done.
@@ -65,7 +65,7 @@ Now set the item that will need to be input.
 
 "data" will contains all data for the input.
 
-"tag" or "item" will contains the items/tags that will need to be input.
+"tag" or "item" will contains the items/tags that will need to be input. If you have a tagged item and a item that is in the same tag group as the first item it will only accept 1 of the item input's due to the way shapeless recipes work in vanilla minecraft, (possibly to change at a later stage as for now this is the case), there for making your recipe 1 item cheaper and incorrect.
 
 "count" is how many of the input content you need to give to the machine for it to process.
 ```json
