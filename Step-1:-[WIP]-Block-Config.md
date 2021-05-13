@@ -16,9 +16,11 @@ to add different tiers of ports you can do the following:
 ```json
 {
   "controllerId": "basic",
+  "name": "Basic",
   "ports": [
     {
       "type": "masterfulmachinery:items",
+      "name": "Basic Item",
       "id": "basic",
       "data": {
         "rows": 3,
@@ -27,6 +29,7 @@ to add different tiers of ports you can do the following:
     },
     {
       "type": "masterfulmachinery:energy",
+      "name": "Basic Energy",
       "id": "chungus",
       "data": {
         "capacity": 1000000000
@@ -34,27 +37,72 @@ to add different tiers of ports you can do the following:
     },
     {
       "type": "masterfulmachinery:fluids",
+      "name": "Small Fluid",
       "id": "small",
       "data": {
         "capacity": 10000
+      }
+    },
+    {
+      "type": "masterfulmachinery:mekanism_gas",
+      "name": "Gassy",
+      "id": "gassy",
+      "data": {
+        "capacity": 100000
+      }
+    },
+    {
+      "type": "masterfulmachinery:mekanism_slurry",
+      "name": "MekSlurry",
+      "id": "mekslurry",
+      "data": {
+        "capacity": 1000000
       }
     }
   ]
 }
 ```
-The previous snippet will add 6 blocks (input and output for each type).
+The previous snippet will add 11 blocks (input and output for each type).
 you must define each tier of port with a given type and it's required limits.
 
-For example the first port tier is of the `masterfulmachinery:items` type, which will add a block for items input and output.
+# For example 
+
+The Machine controller named "Basic" - which can be any name you want this is shown in game when looking at the block
+
+Each port type requires a `name` and `id` field to identify differences between tiers of the same type.
+
+`name` - can be anything you like
+
+`id` - has to all lowercase no special character's and it has to be unique
+
+The first port tier is `masterfulmachinery:items` type, which will add a port for items input and output.
+
+`data`
+
+`rows` - how many rows you want the item port to have
+
+`columns` - how many columns you want the item port to have
 
 The second `masterfulmachinery:energy` which adds a Forge Energy input and output.
 
-The third and final `masterfulmachinery:fluids` which adds a fluid input and output.
+`data`
 
-The `data` limits for the item ports are 3 rows and 3 columns for a total of 9 inventory slots.
+`capacity` - the total amount of rf you want in the energy port the max limit is 2,147,483,647
 
-The limits for the energy is 30000 FE capacity for each.
+The third `masterfulmachinery:fluids` which adds a fluid input and output.
 
-The limits for the fluid ports is 10000 mB so 10 buckets.
+`data`
 
-Each port type requires an `id` field to identify differences between tiers of the same type.
+`capacity` - the total amount of liquid you want in the fluid port the max limit is 2,147,483,647
+
+The forth `masterfulmachinery:mekanism_gas` which adds a gas port that accepts mekanism gas type input and output
+
+`data`
+
+`capacity` - the total amount of gas you want in the gas port the max limit is 9,223,372,036,854,775,808
+
+The fifth `masterfulmachinery:mekanism_slurry` which adds a flurry port that accepts mekanism slurry type input and output
+
+`data`
+
+`capacity` - the total amount of slurry you want in the slurry port the max limit is 9,223,372,036,854,775,808
