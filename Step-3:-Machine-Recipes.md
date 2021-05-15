@@ -78,7 +78,7 @@ Now set the item that will need to be input.
         {
             "type": "masterfulmachinery:items",
             "data":{
-                "tag": "minecraft:wools",
+                "tag": "minecraft:wool",
                 "count": 2
             }
         }
@@ -98,7 +98,7 @@ Now set the type of the material that will be output from the machine. "items" i
         {
             "type": "masterfulmachinery:items",
             "data":{
-                "tag": "minecraft:wools",
+                "tag": "minecraft:wool",
                 "count": 2
             }
         }
@@ -123,7 +123,7 @@ Can be the same as [Input Content](https://github.com/TicTicBoooom-Mods/Masterfu
         {
             "type": "masterfulmachinery:items",
             "data":{
-                "tag": "minecraft:wools",
+                "tag": "minecraft:wool",
                 "count": 2
             }
         }
