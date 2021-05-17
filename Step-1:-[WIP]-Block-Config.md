@@ -133,10 +133,10 @@ To find the block texture open the jar file of the mod navigate to `assets/mod_n
 
 `capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
 
-### `mekanism_slurry`
+### `masterfulmachinery:mekanism_slurry`
 
 <details>
-<summary><h3>masterfulmachinery:mekanism_slurry</h3></summary>
+<summary>Mekanism Slurry</summary>
 
 + `type` - which will add a port for Mekanism Slurry, input and output
 + `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
