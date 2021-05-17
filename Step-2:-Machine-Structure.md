@@ -70,8 +70,32 @@ Name can be anything you want its just a friendlier way of addressing the block
 }
 ```
 first section ("AAA") is the bottom layer of the multiblock
+
 second section ("BIB") is the middle layer of the multiblock
+
 third section ("SSS") is the top layer of the multiblock
+
+Each section can be any length it just depends on what you want your structure to look like.
+
+To make a machine that is X7 x Z5 x Y1
+
+```json
+{
+    "type": "masterfulmachinery:machine_structure",
+    "controllerId": "basic",
+    "id": "example_structure",
+    "name": "Master Machine",
+    "layout": [
+    [
+      "AAAAAAA",
+      "AAAAAAA",
+      "IAAAAAO",
+      "AAAAAAA",
+      "AAACAAA"
+    ]
+  ]
+}
+```
 
 ## 6) Legend
 ```json
@@ -111,17 +135,17 @@ third section ("SSS") is the top layer of the multiblock
       "block": "minecraft:furnace"
     },
     "E": {
-      "block": "masterfulmachinery:mastermachine_tank_port_fluids_output"
+      "block": "masterfulmachinery:basic_small_fluids_output"
     },
     "I":  {
-      "block": "masterfulmachinery:mastermachine_masteritem_port_items_input"
+      "block": "masterfulmachinery:basic_basic_items_input"
     },
     "O": {
-      "block": "masterfulmachinery:mastermachine_tank_port_fluids_input"
+      "block": "masterfulmachinery:basic_small_fluids_input"
     }
   }
 }
 ```
-
+The Legend is where you define what blocks are used in the multiblock structure in this instance we use `"A"` in the structure for the bottom layer and that point's to `"block": "minecraft:cobblestone"` in the legend
 
 Now you can make your multiblock correctly!
