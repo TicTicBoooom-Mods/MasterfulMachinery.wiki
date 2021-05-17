@@ -1,6 +1,6 @@
 Now, you need to make the structure itself that will be  required for the machine to works. This parts is made with datapacks, so make sure you know how to setup datapacks.
 
-For it to actually works you will need to make a .json file in `data/mm/data/recipes/structures/structure.json`. "structure" can be replaced with the name you want.
+For it to actually works you will need to make a .json file in `(datapack name)/data/recipes/structures/structure.json`. "structure" can be replaced with the name you want.
 
 ## 1) Recipe Type
 Make a first line that will set the type of the recipe.
@@ -32,46 +32,96 @@ Now, set a ID for the structure.
 ```
 In this example, we named the structure "example_structure" you can set it to whatever you want, just choose a good name that represents the machine.
 
-## 4) Required Blocks
-After setting up the id of the structure, you now need to setup the required block for the structure.
+## 4) Friendly Name
 ```json
 {
     "type": "masterfulmachinery:machine_structure",
     "controllerId": "basic",
     "id": "example_structure",
-    "blocks": [
-        {
-            "pos":{
-                "x": -1,
-                "y": 0,
-                "z": 0
-            },
-            "block": "masterfulmachinery:basic_port_items_input"
-        },
-        {
-            "pos":{
-                "x": 1,
-                "y": 0,
-                "z": 0
-            },
-            "block": "masterfulmachinery:basic_port_items_output"
-        }
-    ]
+    "name": "Master Machine"
 }
 ```
-In this example we setup two relative coordinate for the Output and Input port. Note that the "x", "y" and "z" coordinates are relative to the controller position. 
+Name can be anything you want its just a friendlier way of addressing the block
 
-Here a example.
+## 5) Layout
 ```json
-        {
-            "pos":{
-                "x": 0,
-                "y": 1,
-                "z": 0
-            },
-            "block": "minecraft:cobblestone"
-        }
+{
+    "type": "masterfulmachinery:machine_structure",
+    "controllerId": "basic",
+    "id": "example_structure",
+    "name": "Master Machine",
+    "layout": [
+    [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    [
+      "BIB",
+      "OFE",
+      "BCB"
+    ],
+    [
+      "SSS",
+      "SSS",
+      "SSS"
+    ]
+  ]
+}
 ```
-In this example, a cobblestone placed on top of the controller (aka 1 block on the y axis) will be required for the multiblock to form. 
+first section ("AAA") is the bottom layer of the multiblock
+second section ("BIB") is the middle layer of the multiblock
+third section ("SSS") is the top layer of the multiblock
+
+## 6) Legend
+```json
+{
+    "type": "masterfulmachinery:machine_structure",
+    "controllerId": "basic",
+    "id": "example_structure",
+    "name": "Master Machine",
+    "layout": [
+    [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    [
+      "BIB",
+      "OFE",
+      "BCB"
+    ],
+    [
+      "SSS",
+      "SSS",
+      "SSS"
+    ]
+  ],
+  "legend": {
+    "A": {
+      "block": "minecraft:cobblestone"
+    },
+    "S": {
+      "block": "minecraft:stone"
+    },
+    "B": {
+      "block": "minecraft:oak_log"
+    },
+    "F": {
+      "block": "minecraft:furnace"
+    },
+    "E": {
+      "block": "masterfulmachinery:mastermachine_tank_port_fluids_output"
+    },
+    "I":  {
+      "block": "masterfulmachinery:mastermachine_masteritem_port_items_input"
+    },
+    "O": {
+      "block": "masterfulmachinery:mastermachine_tank_port_fluids_input"
+    }
+  }
+}
+```
+
 
 Now you can make your multiblock correctly!
