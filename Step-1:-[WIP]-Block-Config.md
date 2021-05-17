@@ -17,9 +17,11 @@ to add different tiers of ports you can do the following:
 {
   "controllerId": "basic",
   "name": "Basic",
+  "textureOverride": "minecraft:block/cactus_side",
   "ports": [
     {
       "type": "masterfulmachinery:items",
+      "textureOverride": "minecraft:block/melon_side",
       "name": "Basic Item",
       "id": "basic",
       "data": {
@@ -71,11 +73,19 @@ The Machine controller named "Basic" - which can be any name you want this is sh
 
 Each port type requires a `name` and `id` field to identify differences between tiers of the same type.
 
+Each port and controller can have a texture override but this is optional, if you set the override in the controller section it will apply that texture to all ports, if you assign the override to the port it will use that one instead
+
 `name` - can be anything you like
 
-`id` - has to all lowercase no special character's and it has to be unique
+`id` - has to be all lowercase, no special character's and it has to be unique.
 
-The first port tier is `masterfulmachinery:items` type, which will add a port for items input and output.
+`textureOverride` - will apply the selected blocks texture to the controller block and port's.
+
+The first port tier is `masterfulmachinery:items`
+
+`type` - which will add a port for items input and output.
+
+`name` - name that appears ingame
 
 `data`
 
