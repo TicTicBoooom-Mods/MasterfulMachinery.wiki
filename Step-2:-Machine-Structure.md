@@ -77,6 +77,8 @@ third section ("SSS") is the top layer of the multiblock
 
 Each section can be any length it just depends on what you want your structure to look like.
 
+To have a air gap in your structure you just add a space to the layout where you want the air gap to be.
+
 Please note that for a structure to be valid it NEEDS a capital "C" some where in the structure, also the capital "C" is reserved ONLY for the controller and cannot be used for other block's in your structure
 
 To make a machine that is X7 x Z5 x Y1
@@ -90,9 +92,9 @@ To make a machine that is X7 x Z5 x Y1
     "layout": [
     [
       "AAAAAAA",
-      "AAAAAAA",
-      "IAAAAAO",
-      "AAAAAAA",
+      "A AAA A",
+      "IAA AAO",
+      "A AAA A",
       "AAACAAA"
     ]
   ]
