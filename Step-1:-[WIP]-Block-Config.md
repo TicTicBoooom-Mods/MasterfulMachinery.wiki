@@ -85,7 +85,9 @@ The first port tier is `masterfulmachinery:items`
 
 `type` - which will add a port for items input and output.
 
-`name` - name that appears ingame
+`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+
+`name` - name that appears in game when you hover over the item.
 
 `data`
 
