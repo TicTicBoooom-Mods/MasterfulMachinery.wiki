@@ -81,7 +81,7 @@ Each port and controller can have a texture override but this is optional, if yo
 
 `textureOverride` - will apply the selected blocks texture to the controller block and port's.
 
-to find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want the to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
+to find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want, then to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
 
 ### The first port tier is `masterfulmachinery:items`
 
