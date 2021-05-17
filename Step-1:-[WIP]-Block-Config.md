@@ -81,6 +81,8 @@ Each port and controller can have a texture override but this is optional, if yo
 
 `textureOverride` - will apply the selected blocks texture to the controller block and port's.
 
+to find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want the to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
+
 ### The first port tier is `masterfulmachinery:items`
 
 `type` - which will add a port for items input and output.
@@ -105,21 +107,39 @@ Each port and controller can have a texture override but this is optional, if yo
 
 `data`
 
-`capacity` - the total amount of rf you want in the energy port the max limit is 2,147,483,647
+`capacity` - the total amount of rf you want in the energy port, the max limit is 2,147,483,647
 
-### The third `masterfulmachinery:fluids` which adds a fluid input and output.
+### The third `masterfulmachinery:fluids`
+
+`type` - which will add a port for fluid's input and output
+
+`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+
+`name` - name that appears in game when you hover over the item.
 
 `data`
 
-`capacity` - the total amount of liquid you want in the fluid port the max limit is 2,147,483,647
+`capacity` - the total amount of liquid you want in the fluid port, the max limit is 2,147,483,647
 
-### The forth `masterfulmachinery:mekanism_gas` which adds a gas port that accepts mekanism gas type input and output
+### The forth `masterfulmachinery:mekanism_gas`
+
+`type` - which will add a port for Mekanism gas, input and output
+
+`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+
+`name` - name that appears in game when you hover over the item.
 
 `data`
 
 `capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
 
-### The fifth `masterfulmachinery:mekanism_slurry` which adds a slurry port that accepts mekanism slurry type input and output
+### The fifth `masterfulmachinery:mekanism_slurry`
+
+`type` - which will add a port for Mekanism Slurry, input and output
+
+`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+
+`name` - name that appears in game when you hover over the item.
 
 `data`
 
