@@ -75,13 +75,13 @@ Each port type requires a `name` and `id` field to identify differences between 
 
 Each port and controller can have a texture override but this is optional, if you set the override in the controller section it will apply that texture to all ports, if you assign the override to the port it will use that one instead
 
-`name` - can be anything you like
-
 `id` - has to be all lowercase, no special character's and it has to be unique.
+
+`name` - can be anything you like
 
 `textureOverride` - will apply the selected blocks texture to the controller block and port's.
 
-The first port tier is `masterfulmachinery:items`
+### The first port tier is `masterfulmachinery:items`
 
 `type` - which will add a port for items input and output.
 
@@ -95,26 +95,26 @@ The first port tier is `masterfulmachinery:items`
 
 `columns` - how many columns you want the item port to have
 
-The second `masterfulmachinery:energy` which adds a Forge Energy input and output.
+### The second `masterfulmachinery:energy` which adds a Forge Energy input and output.
 
 `data`
 
 `capacity` - the total amount of rf you want in the energy port the max limit is 2,147,483,647
 
-The third `masterfulmachinery:fluids` which adds a fluid input and output.
+### The third `masterfulmachinery:fluids` which adds a fluid input and output.
 
 `data`
 
 `capacity` - the total amount of liquid you want in the fluid port the max limit is 2,147,483,647
 
-The forth `masterfulmachinery:mekanism_gas` which adds a gas port that accepts mekanism gas type input and output
+### The forth `masterfulmachinery:mekanism_gas` which adds a gas port that accepts mekanism gas type input and output
 
 `data`
 
-`capacity` - the total amount of gas you want in the gas port the max limit is 9,223,372,036,854,775,808
+`capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
 
-The fifth `masterfulmachinery:mekanism_slurry` which adds a flurry port that accepts mekanism slurry type input and output
+### The fifth `masterfulmachinery:mekanism_slurry` which adds a slurry port that accepts mekanism slurry type input and output
 
 `data`
 
-`capacity` - the total amount of slurry you want in the slurry port the max limit is 9,223,372,036,854,775,808
+`capacity` - the total amount of slurry you want in the slurry port, the max limit is 9,223,372,036,854,775,808
