@@ -77,6 +77,8 @@ third section ("SSS") is the top layer of the multiblock
 
 Each section can be any length it just depends on what you want your structure to look like.
 
+Please note that for a structure to be valid it NEEDS a capital "C" some where in the structure, also the capital "C" is reserved ONLY for the controller and cannot be used for other block's in your structure
+
 To make a machine that is X7 x Z5 x Y1
 
 ```json
@@ -146,6 +148,15 @@ To make a machine that is X7 x Z5 x Y1
   }
 }
 ```
-The Legend is where you define what blocks are used in the multiblock structure in this instance we use `"A"` in the structure for the bottom layer and that point's to `"block": "minecraft:cobblestone"` in the legend
+The Legend is where you define what blocks are used in the multi-block structure, in this instance we use `"A"` in the structure for the bottom layer and that point's to `"block": "minecraft:cobblestone"` in the legend.
 
-Now you can make your multiblock correctly!
+Each legend requires a unique key, below is a Legend and the `"O"` is the key. Remember `"C"` is reserved for the controller but `"c"` is not (note the case of both C's)
+```json
+"O": {
+      "block": "masterfulmachinery:basic_small_fluids_input"
+    }
+```
+
+You can also reuse some letter's by making them lower case, whats cools about this format is that a capital "A" and a lowercase "a" are 2 different legend key's, you can also use number's but remember only 1 character can be used per legend key's
+
+Now you can make your multi-block correctly!
