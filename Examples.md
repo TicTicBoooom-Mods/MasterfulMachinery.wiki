@@ -65,32 +65,43 @@ A simple machine that will require a Item input on the left of the controller, a
     "type": "masterfulmachinery:machine_structure",
     "controllerId": "basic",
     "id": "example_structure",
-    "blocks": [
-        {
-            "pos":{
-                "x": -1,
-                "y": 0,
-                "z": 0
-            },
-            "block": "masterfulmachinery:basic_basic_port_items_input"
-        },
-        {
-            "pos":{
-                "x": 0,
-                "y": 1,
-                "z": 0
-            },
-            "block": "minecraft:cobblestone"
-        },
-        {
-            "pos":{
-                "x": 1,
-                "y": 0,
-                "z": 0
-            },
-            "block": "masterfulmachinery:basic_basic_port_items_output"
-        }
+  "layout": [
+    [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    [
+      "BSB",
+      "OFE",
+      "BCB"
+    ],
+    [
+      "SSS",
+      "SSS",
+      "SSS"
     ]
+  ],
+  "legend": {
+    "A": {
+      "block": "minecraft:cobblestone"
+    },
+    "S": {
+      "block": "minecraft:stone"
+    },
+    "B": {
+      "block": "minecraft:oak_log"
+    },
+    "F": {
+      "block": "minecraft:furnace"
+    },
+    "E": {
+      "block": "masterfulmachinery:basic_basic_port_items_input"
+    }
+    "O": {
+      "block": "masterfulmachinery:basic_basic_port_items_output"
+    }
+  }
 }
 ```
 
