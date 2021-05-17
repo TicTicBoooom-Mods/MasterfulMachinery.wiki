@@ -1,7 +1,7 @@
 Now that your multiblock is done, it's cool but how do i make it actually doing something?
 This section is about Machine Processing and use datapacks. It will help you making your machine having custom recipes.
 
-For it to actually works you will need to make a .json file in data/mm/data/recipes/structure_processing.json. "structure_processing" can be replaced with the name you want. 
+For it to actually works you will need to make a .json file in `data/mm/data/recipes/structure_processing.json`. "structure_processing" can be replaced with the name you want. 
 
 ## 1) Recipe Type
 Make a first line that will set the type of the recipe.
