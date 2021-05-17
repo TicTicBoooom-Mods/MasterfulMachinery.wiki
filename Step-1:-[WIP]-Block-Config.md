@@ -81,7 +81,7 @@ Each port and controller can have a texture override but this is optional, if yo
 
 `textureOverride` - will apply the selected blocks texture to the controller block and port's.
 
-to find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want, then to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
+To find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want, then to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
 
 ### The first port tier is `masterfulmachinery:items`
 
@@ -133,14 +133,15 @@ to find the block texture open the jar file of the mod navigate to `assets/mod_n
 
 `capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
 
-### The fifth `masterfulmachinery:mekanism_slurry`
+### `mekanism_slurry`
 
-`type` - which will add a port for Mekanism Slurry, input and output
+<details>
+<summary><h3>masterfulmachinery:mekanism_slurry</h3></summary>
 
-`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `type` - which will add a port for Mekanism Slurry, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `capacity` - the total amount of slurry you want in the slurry port, the max limit is 9,223,372,036,854,775,808
 
-`name` - name that appears in game when you hover over the item.
-
-`data`
-
-`capacity` - the total amount of slurry you want in the slurry port, the max limit is 9,223,372,036,854,775,808
+</details>
