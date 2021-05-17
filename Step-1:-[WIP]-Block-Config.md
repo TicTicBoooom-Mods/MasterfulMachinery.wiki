@@ -95,7 +95,13 @@ Each port and controller can have a texture override but this is optional, if yo
 
 `columns` - how many columns you want the item port to have
 
-### The second `masterfulmachinery:energy` which adds a Forge Energy input and output.
+### The second `masterfulmachinery:energy`
+
+`type` - which will add a port for Forge energy input and output
+
+`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+
+`name` - name that appears in game when you hover over the item.
 
 `data`
 
