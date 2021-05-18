@@ -24,3 +24,5 @@ to add create integration to the `machine_process` recipes:
     ]
 }
 ```
+
+to add port blocks: [CLICK HERE](https://github.com/TicTicBoooom-Mods/MasterfulMachinery/wiki/Step-1:-%5BWIP%5D-Block-Config)
