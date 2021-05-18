@@ -60,6 +60,23 @@ to add different tiers of ports you can do the following:
       "data": {
         "capacity": 1000000
       }
+    },
+    {
+      "type": "masterfulmachinery:create_rotation",
+      "name": "Spinny",
+      "id": "spinny",
+      "data": {
+      }
+    },
+    {
+      "type": "masterfulmachinery:pncr_pressure",
+      "name": "Air",
+      "id": "air",
+      "data": {
+        "volume": 5000,
+        "dangerPressure": 15,
+        "criticalPressure": 30
+      }
     }
   ]
 }
