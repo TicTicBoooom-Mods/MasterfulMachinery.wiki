@@ -1,5 +1,5 @@
 # Config
-### These need to be placed on the Masterful Machinery config folder.
+### These need to be placed in the config/Masterful_Machinery/controllers folder.
 
 A script that register's a basic controller, a item, fluid, energy, gas and slurry port for input and output.
 ```json
