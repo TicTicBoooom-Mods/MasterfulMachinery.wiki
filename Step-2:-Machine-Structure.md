@@ -159,6 +159,6 @@ Each legend requires a unique key, below is a Legend and the `"O"` is the key. R
     }
 ```
 
-You can also reuse some letter's by making them lower case, whats cools about this format is that a capital "A" and a lowercase "a" are 2 different legend key's, you can also use number's but remember only 1 character can be used per legend key's
+You can also reuse some letter's by making them lower case, whats cool about this format is that a capital "A" and a lowercase "a" are 2 different legend key's, you can also use number's and symbols, but remember only 1 character can be used per legend key's.
 
 Now you can make your multi-block correctly!
