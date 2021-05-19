@@ -53,7 +53,7 @@ A script that register's a basic controller, a item, fluid, energy, gas and slur
 ```
 
 # Datapacks
-### All of these files need to be placed in a custom datapack as a json file that is placed in `"(datapackName)/data/mm/recipes"`. If you use KubeJS you can just event.custom these.
+### All of these files need to be placed in a custom datapack as a json file that is placed in `"(datapackName)/data/mm/recipes/structures"` for structure files and `"(datapackName)/data/mm/recipes"` for recipe files. If you use KubeJS you can just event.custom these.
 
 A simple machine that will require a Item input on the left of the controller, a Item Output Port on the right and a cobblestone on the top.
 <details>
