@@ -63,7 +63,7 @@ Now set the type of the material that will be input in the machine. "items" is f
 ## 5) Input Content
 Now set the item that will need to be input.
 
-"perTick" make's the port run perTick.
+"perTick" make's the port run perTick, this can be true or false
 
 "data" will contains all data for the input.
 
@@ -79,7 +79,7 @@ Now set the item that will need to be input.
     "inputs": [
         {
             "type": "masterfulmachinery:items",
-            "perTick": True,
+            "perTick": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
@@ -100,7 +100,7 @@ Now set the type of the material that will be output from the machine. "items" i
     "inputs": [
         {
             "type": "masterfulmachinery:items",
-            "perTick": True,
+            "perTick": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
@@ -126,7 +126,7 @@ Can be the same as [Input Content](https://github.com/TicTicBoooom-Mods/Masterfu
     "inputs": [
         {
             "type": "masterfulmachinery:items",
-            "perTick": True,
+            "perTick": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
