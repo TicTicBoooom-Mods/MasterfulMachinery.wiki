@@ -162,3 +162,30 @@ To find the block texture open the jar file of the mod navigate to `assets/mod_n
     + `capacity` - the total amount of slurry you want in the slurry port, the max limit is 9,223,372,036,854,775,808
 
 </details>
+
+### `masterfulmachinery:create_rotation`
+
+<details>
+<summary>Create Rotation</summary>
+
++ `type` - which will add a port for Create Rotation, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+
+</details>
+
+### `masterfulmachinery:pncr_pressure`
+
+<details>
+<summary>Pneumaticcraft Pressure</summary>
+
++ `type` - which will add a port for Create Rotation, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `volume` - the total amount of air the port can hold.
+    + `dangerPressure` - the amount of pressure before things start to get dangerous (not really sure lol will update as i learn more)
+    + `criticalPressure` - the point at which the port explodes
+
+</details>
