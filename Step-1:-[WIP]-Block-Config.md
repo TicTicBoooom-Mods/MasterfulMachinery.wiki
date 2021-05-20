@@ -100,55 +100,58 @@ Each port and controller can have a texture override but this is optional, if yo
 
 To find the block texture open the jar file of the mod navigate to `assets/mod_name/textures/block/` find the texture you want, then to create the string you need `"mod_name:block/"(more folder names, depends on the mod separated by a /)"/file name" of image without the extension`
 
-### The first port tier is `masterfulmachinery:items`
+### `masterfulmachinery:items`
 
-`type` - which will add a port for items input and output.
+<details>
+<summary>Item's</summary>
 
-`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `type` - which will add a port for Item's, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `rows` - how many rows you want the item port to have
+    + `columns` - how many columns you want the item port to have
 
-`name` - name that appears in game when you hover over the item.
+</details>
 
-`data`
+### `masterfulmachinery:energy`
 
-`rows` - how many rows you want the item port to have
+<details>
+<summary>Forge Energy</summary>
 
-`columns` - how many columns you want the item port to have
++ `type` - which will add a port for Forge Energy, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `capacity` - the total amount of Forge Energy you want in the energy port, the max limit is 2,147,483,647
 
-### The second `masterfulmachinery:energy`
+</details>
 
-`type` - which will add a port for Forge energy input and output
+### `masterfulmachinery:fluids`
 
-`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
+<details>
+<summary>Fluid's</summary>
 
-`name` - name that appears in game when you hover over the item.
++ `type` - which will add a port for Fluid's, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `capacity` - the total amount of liquid you want in the fluid port, the max limit is 2,147,483,647
 
-`data`
+</details>
 
-`capacity` - the total amount of rf you want in the energy port, the max limit is 2,147,483,647
+### `masterfulmachinery:mekanism_gas`
 
-### The third `masterfulmachinery:fluids`
+<details>
+<summary>Mekanism Gas</summary>
 
-`type` - which will add a port for fluid's input and output
++ `type` - which will add a port for Mekanism Gas, input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
 
-`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
-
-`name` - name that appears in game when you hover over the item.
-
-`data`
-
-`capacity` - the total amount of liquid you want in the fluid port, the max limit is 2,147,483,647
-
-### The forth `masterfulmachinery:mekanism_gas`
-
-`type` - which will add a port for Mekanism gas, input and output
-
-`textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
-
-`name` - name that appears in game when you hover over the item.
-
-`data`
-
-`capacity` - the total amount of gas you want in the gas port, the max limit is 9,223,372,036,854,775,808
+</details>
 
 ### `masterfulmachinery:mekanism_slurry`
 
@@ -180,11 +183,11 @@ To find the block texture open the jar file of the mod navigate to `assets/mod_n
 <details>
 <summary>Pneumaticcraft Pressure</summary>
 
-+ `type` - which will add a port for Create Rotation, input and output
++ `type` - which will add a port for Pneumaticcraft Pressure, input and output
 + `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
 + `name` - name that appears in game when you hover over the item.
 + `data`
-    + `volume` - the total amount of air the port can hold.
+    + `volume` - the total amount of air the port can hold. the max limit is 2,147,483,647
     + `dangerPressure` - the amount of pressure before things start to get dangerous (not really sure lol will update as i learn more)
     + `criticalPressure` - the point at which the port explodes
 
