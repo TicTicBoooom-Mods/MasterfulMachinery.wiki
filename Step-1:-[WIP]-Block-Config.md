@@ -81,7 +81,7 @@ to add different tiers of ports you can do the following:
   ]
 }
 ```
-The previous snippet will add 11 blocks (input and output for each type).
+The previous snippet will add 15 blocks (input and output for each type).
 you must define each tier of port with a given type and it's required limits.
 
 # For example 
