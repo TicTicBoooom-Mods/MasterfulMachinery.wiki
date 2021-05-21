@@ -77,6 +77,14 @@ to add different tiers of ports you can do the following:
         "dangerPressure": 15,
         "criticalPressure": 30
       }
+    },
+    {
+      "type": "masterfulmachinery:astral_starlight",
+      "name": "Air",
+      "id": "air",
+      "data": {
+        "capacity": 1000
+      }
     }
   ]
 }
