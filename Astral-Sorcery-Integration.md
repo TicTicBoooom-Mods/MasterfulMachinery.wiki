@@ -1,3 +1,4 @@
+```json
 {
     "type": "masterfulmachinery:machine_process",
     "structureId": "example_structure",
@@ -20,5 +21,5 @@
         }
     ]
 }
-
-NOTE the output is not working due to api restrictions from AS
+```
+NOTE the output is not working due to api restrictions from Astral
