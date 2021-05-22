@@ -200,3 +200,16 @@ To find the block texture open the jar file of the mod navigate to `assets/mod_n
     + `criticalPressure` - the point at which the port explodes
 
 </details>
+
+### `masterfulmachinery:astral_starlight`
+
+<details>
+<summary>Astral Sorcery Starlight</summary>
+
++ `type` - which will add a port for Astral Sorcery Starlight input and output
++ `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
++ `name` - name that appears in game when you hover over the item.
++ `data`
+    + `capacity` - the total amount of starlight the port can hold. the max limit is (tbc)
+    
+</details>
