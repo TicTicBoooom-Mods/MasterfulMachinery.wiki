@@ -66,6 +66,7 @@ to add different tiers of ports you can do the following:
       "name": "Spinny",
       "id": "spinny",
       "data": {
+         "stress": 1
       }
     },
     {
