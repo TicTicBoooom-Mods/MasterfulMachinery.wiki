@@ -80,8 +80,8 @@ to add different tiers of ports you can do the following:
     },
     {
       "type": "masterfulmachinery:astral_starlight",
-      "name": "Air",
-      "id": "air",
+      "name": "Astral",
+      "id": "star",
       "data": {
         "capacity": 1000
       }
