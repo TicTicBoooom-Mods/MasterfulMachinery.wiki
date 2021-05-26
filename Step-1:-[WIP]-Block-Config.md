@@ -184,6 +184,7 @@ To find the block texture open the jar file of the mod navigate to `assets/mod_n
 + `textureOverride` - will override the texture of this port only if you've set it on the controller this will override that.
 + `name` - name that appears in game when you hover over the item.
 + `data`
+    + `stress` - the amount of stress the port will have on your contraptions
 
 </details>
 
