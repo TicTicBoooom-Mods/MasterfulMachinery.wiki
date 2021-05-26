@@ -22,4 +22,3 @@
     ]
 }
 ```
-> NOTE the output is not working due to api restrictions from Astral
