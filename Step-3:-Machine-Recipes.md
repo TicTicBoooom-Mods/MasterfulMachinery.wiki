@@ -65,6 +65,8 @@ Now set the item that will need to be input.
 
 "perTick" make's the port run perTick, this can be true or false
 
+"consumeInstantly" makes the port consume the input items instantly (only for input not output).
+
 "data" will contains all data for the input.
 
 "tag" or "item" will contains the items/tags that will need to be input. If you have a tagged item and a item that is in the same tag group as the first item it will only accept 1 of the item input's due to the way shapeless recipes work in vanilla minecraft, (possibly to change at a later stage as for now this is the case), there for making your recipe 1 item cheaper and incorrect.
