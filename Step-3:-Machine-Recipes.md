@@ -103,6 +103,7 @@ Now set the type of the material that will be output from the machine. "items" i
         {
             "type": "masterfulmachinery:items",
             "perTick": true,
+            "consumeInstantly": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
@@ -129,6 +130,7 @@ Can be the same as [Input Content](https://github.com/TicTicBoooom-Mods/Masterfu
         {
             "type": "masterfulmachinery:items",
             "perTick": true,
+            "consumeInstantly": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
