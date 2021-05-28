@@ -82,6 +82,7 @@ Now set the item that will need to be input.
         {
             "type": "masterfulmachinery:items",
             "perTick": true,
+            "consumeInstantly": true,
             "data":{
                 "tag": "minecraft:wool",
                 "count": 2
