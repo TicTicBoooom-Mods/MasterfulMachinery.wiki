@@ -139,13 +139,13 @@ To make a machine that is X7 x Z5 x Y1
       "block": "minecraft:furnace"
     },
     "E": {
-      "block": "masterfulmachinery:basic_small_fluids_output"
+      "block": "masterfulmachinery:basic_small_port_fluids_output"
     },
     "I":  {
-      "block": "masterfulmachinery:basic_basic_items_input"
+      "block": "masterfulmachinery:basic_basic_port_items_input"
     },
     "O": {
-      "block": "masterfulmachinery:basic_small_fluids_input"
+      "block": "masterfulmachinery:basic_small_port_fluids_input"
     }
   }
 }
@@ -155,13 +155,13 @@ The Legend is where you define what blocks are used in the multi-block structure
 Each legend requires a unique key, below is a Legend and the `"O"` is the key. Remember `"C"` is reserved for the controller but `"c"` is not (note the case of both C's)
 ```json
 "O": {
-      "block": "masterfulmachinery:basic_small_fluids_input"
+      "block": "masterfulmachinery:basic_small_port_fluids_input"
     }
 ```
 
 You can also reuse some letter's by making them lower case, whats cool about this format is that a capital "A" and a lowercase "a" are 2 different legend key's, you can also use number's and symbols, but remember only 1 character can be used per legend key's.
 
-To add custom property requirements (e.g. facing direction for some blocks) to the blocks in the legend, you can ammend the object to the following example like so:
+To add custom property requirements (e.g. facing direction for some blocks) to the blocks in the legend, you can amend the object to the following example like so:
 
 ```json
 "O": {
@@ -172,7 +172,7 @@ To add custom property requirements (e.g. facing direction for some blocks) to t
     }
 ```
 
-the above withh require an oak log block lying on theacross the x axis.
+the above will require an oak log block lying on the x axis.
 
 
 Now you can make your multi-block correctly!
