@@ -10,7 +10,8 @@ to add create integration to the `machine_process` recipes:
         {
             "type": "masterfulmachinery:pncr_pressure",
             "data":{
-                "air": 100
+                "air": 100,
+                "minAir": 2000
             }
         }
     ],
@@ -18,7 +19,8 @@ to add create integration to the `machine_process` recipes:
         {
             "type": "masterfulmachinery:pncr_pressure",
             "data":{
-                "air": 100
+                "air": 100,
+                "minAir": 2000
             }
         }
     ]
